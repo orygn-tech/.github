@@ -15,14 +15,19 @@ Based in the Houston, Texas area. Everything we do lives at **[orygn.tech](https
 
 ## Products
 
-- **[WebShield](https://webshield.orygn.tech)**: website security scanning and a growing security knowledge base
-- **[Deposit Record](https://deposit.orygn.tech)**: security-deposit compliance and letter generation for renters
-- **[BitSeal](https://bitseal.orygn.tech)**: tamper-evident cryptographic sealing and verification
-- **[Vendor Vault](https://vendorvault.orygn.tech)**: vendor access management for teams
-- **[DiligenceDesk](https://diligencedesk.orygn.tech)**: due-diligence workflows
-- **[File X-Ray](https://filexray.orygn.tech)**: deep file inspection and metadata analysis
-
-See the full lineup at [orygn.tech/tools](https://orygn.tech/tools).
+- **[WebShield](https://orygn.tech/products/webshield)**: website security scanner for headers, TLS, and known CVEs
+- **[Beaconly](https://orygn.tech/products/beaconly)**: check whether AI crawlers can actually find and read your site
+- **[BitSeal](https://orygn.tech/products/bitseal)**: cryptographic file provenance and tamper-evident sealing
+- **[CI Evidence Pack](https://orygn.tech/products/ci-evidence-pack)**: tamper-evident artifacts for CI/CD pipelines
+- **[File X-Ray](https://orygn.tech/products/file-xray)**: deep file metadata inspection
+- **[Deposit Record](https://orygn.tech/products/deposit-record)**: return a security deposit correctly, with compliant letters
+- **[DiligenceDesk](https://orygn.tech/products/diligencedesk)**: federal contractor due diligence
+- **[Vendor Access Vault](https://orygn.tech/products/vendor-vault)**: secure vendor credential management
+- **[Omnicord](https://orygn.tech/products/omnicord)**: MCP server for Discord
+- **[OPA MCP](https://orygn.tech/products/opa-mcp)**: Model Context Protocol server for Open Policy Agent
+- **[Entra Credential Sentinel](https://orygn.tech/products/entra-credential-sentinel)**: monitor service-principal and app credential expiry in Microsoft Entra ID
+- **[Entra OAuth Consent Auditor](https://orygn.tech/products/entra-oauth-consent-auditor)**: detect risky OAuth consent grants in Microsoft Entra ID
+- **[Zombie Account Hunter](https://orygn.tech/products/zombie-account-hunter)**: find inactive accounts, stale service principals, and unused licenses in Microsoft Entra ID
 
 ## Research
 
@@ -34,4 +39,4 @@ We publish original security and technical research:
 
 ## Get in touch
 
-[daniel@orygn.tech](mailto:daniel@orygn.tech) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/company/orygn-llc/) &nbsp;|&nbsp; [orygn.tech](https://orygn.tech)
+[contact@orygn.tech](mailto:contact@orygn.tech) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/company/orygn-llc/) &nbsp;|&nbsp; [orygn.tech](https://orygn.tech)
