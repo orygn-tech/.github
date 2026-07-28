@@ -1,0 +1,37 @@
+# Orygn
+
+**Custom software, automation, and security systems for real operational work.**
+
+We build custom software, internal tools, workflow automation, websites, and security-minded systems. We work with people at every level, from someone with a first idea to teams that have outgrown their tools, on projects of every size and kind.
+
+Based in the Houston, Texas area. Everything we do lives at **[orygn.tech](https://orygn.tech)**.
+
+## What we do
+
+- **Custom software and internal tools**: the next version, built properly
+- **Workflow automation**: take the manual busywork out of the day
+- **Security-minded systems**: security considered from the first line, not bolted on afterward
+- **Websites, portals, and dashboards**: see [orygn.tech/services](https://orygn.tech/services)
+
+## Products
+
+- **[WebShield](https://webshield.orygn.tech)**: website security scanning and a growing security knowledge base
+- **[Deposit Record](https://deposit.orygn.tech)**: security-deposit compliance and letter generation for renters
+- **[BitSeal](https://bitseal.orygn.tech)**: tamper-evident cryptographic sealing and verification
+- **[Vendor Vault](https://vendorvault.orygn.tech)**: vendor access management for teams
+- **[DiligenceDesk](https://diligencedesk.orygn.tech)**: due-diligence workflows
+- **[File X-Ray](https://filexray.orygn.tech)**: deep file inspection and metadata analysis
+
+See the full lineup at [orygn.tech/tools](https://orygn.tech/tools).
+
+## Research
+
+We publish original security and technical research:
+
+- **[The Recipe Is the Fingerprint](https://orygn.tech/research/png-residue)**: deanonymizing AI-image metadata
+- **[The Slopsquatting Census](https://orygn.tech/research/slopsquatting)**: hallucinated package names in the software supply chain
+- **[Deletable Primes](https://orygn.tech/research/deletable-primes)**: a small result in number theory
+
+## Get in touch
+
+[daniel@orygn.tech](mailto:daniel@orygn.tech) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/company/orygn-llc/) &nbsp;|&nbsp; [orygn.tech](https://orygn.tech)
