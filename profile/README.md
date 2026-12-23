@@ -16,7 +16,6 @@ Based in the Houston, Texas area. Everything we do lives at **[orygn.tech](https
 ## Products
 
 - **[WebShield](https://orygn.tech/products/webshield)**: website security scanner for headers, TLS, and known CVEs
-- **[Beaconly](https://orygn.tech/products/beaconly)**: check whether AI crawlers can actually find and read your site
 - **[BitSeal](https://orygn.tech/products/bitseal)**: cryptographic file provenance and tamper-evident sealing
 - **[CI Evidence Pack](https://orygn.tech/products/ci-evidence-pack)**: tamper-evident artifacts for CI/CD pipelines
 - **[File X-Ray](https://orygn.tech/products/file-xray)**: deep file metadata inspection
