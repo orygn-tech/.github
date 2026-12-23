@@ -25,9 +25,6 @@ Based in the Houston, Texas area. Everything we do lives at **[orygn.tech](https
 - **[Vendor Access Vault](https://orygn.tech/products/vendor-vault)**: secure vendor credential management
 - **[Omnicord](https://orygn.tech/products/omnicord)**: MCP server for Discord
 - **[OPA MCP](https://orygn.tech/products/opa-mcp)**: Model Context Protocol server for Open Policy Agent
-- **[Entra Credential Sentinel](https://orygn.tech/products/entra-credential-sentinel)**: monitor service-principal and app credential expiry in Microsoft Entra ID
-- **[Entra OAuth Consent Auditor](https://orygn.tech/products/entra-oauth-consent-auditor)**: detect risky OAuth consent grants in Microsoft Entra ID
-- **[Zombie Account Hunter](https://orygn.tech/products/zombie-account-hunter)**: find inactive accounts, stale service principals, and unused licenses in Microsoft Entra ID
 
 ## Research
 
