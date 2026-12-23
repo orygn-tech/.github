@@ -23,7 +23,7 @@ Based in the Houston, Texas area. Everything we do lives at **[orygn.tech](https
 - **[Deposit Record](https://orygn.tech/products/deposit-record)**: return a security deposit correctly, with compliant letters
 - **[DiligenceDesk](https://orygn.tech/products/diligencedesk)**: federal contractor due diligence
 - **[Vendor Access Vault](https://orygn.tech/products/vendor-vault)**: secure vendor credential management
-- **[Omnicord](https://orygn.tech/products/omnicord)**: MCP server for Discord
+- **[Discord MCP](https://orygn.tech/products/discord-mcp)**: MCP server for managing Discord
 - **[OPA MCP](https://orygn.tech/products/opa-mcp)**: Model Context Protocol server for Open Policy Agent
 
 ## Research
